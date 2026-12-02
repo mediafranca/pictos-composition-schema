@@ -5,22 +5,22 @@
   "mode": "committed",
   "source": {
     "repository": "https://github.com/hspencer/pictos-net",
-    "commit": "3945e2a45dc3e9cd93f23038a968b7d3cd55ec77",
+    "commit": "37159c7be13255080f9aa154ac2197a4c5af33c2",
     "path": "schemas/pictos-composition-schema",
     "dirty": false
   },
-  "contentHash": "77af0a4cd99e818f38dcb87cf49eb2221e44305fdb15b51c2a06d91a82971d2c",
+  "contentHash": "beb66cbe870ba040e1cbebaf9fa6a4345a0943e418a1b94c387967b22b79a9aa",
   "files": [
     {
       "path": "LICENSE",
-      "sha256": "b104ba20d51a980a97004f3c0665637cbe8b566964b19db8e1960140114ef32e",
-      "size": 771,
+      "sha256": "5eebefd3682e32d661f307a28539b304e5e52fb1eb33ba214e61d7a57663e4f0",
+      "size": 18659,
       "executable": false
     },
     {
       "path": "README.md",
-      "sha256": "3d27a9ec42f39039ab2e2c640eae35c417d39357ef7b7f6fcb785861a7be036b",
-      "size": 3866,
+      "sha256": "d13c0b90e8ec74538b31b6d1e3b3f668d1959362b3b8df7cfec380b4ae7b3a28",
+      "size": 5425,
       "executable": false
     },
     {
